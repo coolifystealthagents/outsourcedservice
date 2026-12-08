@@ -1,4 +1,5 @@
 import { FeaturedComparison } from './FeaturedComparison';
+import { isPrunedPath } from '../pruned-paths';
 import { notFound } from 'next/navigation';
 import { Header, Footer } from '../components';
 import { blogPosts, generatedBlogPosts, batchBlogPosts, august13BlogPosts, august14BlogPosts, august17BlogPosts } from '../data';
@@ -94,7 +95,7 @@ export function BlogListing({ page = 1 }: { page?: number }) {
     ...generatedBlogPosts.map((item) => ({ slug: item[0], title: item[1], excerpt: item[2], minutes: item[3] })),
     ...earlierBlogPosts.filter((item)=>!('published' in item&&item.published==='2026-10-08')),
     ...earlierBlogPosts.filter((item)=>!('published' in item&&item.published==='2026-10-09')),
-  ];
+  ].filter(post => !isPrunedPath(`/blog/${post.slug}`));
   const total = Math.max(1, Math.ceil(posts.length / PAGE_SIZE));
   if (page < 1 || page > total) notFound();
   const visible = posts.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);

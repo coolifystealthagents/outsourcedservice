@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { isPrunedPath } from '../../pruned-paths';
 import { October22BlogArticle } from '../../october22-blog-article';
 import { october22BlogPosts } from '../../oct22-content';
 import { october25BlogPosts } from '../../oct25-content';
@@ -98,7 +99,7 @@ const sources = [
 ] as const;
 
 export function generateStaticParams() {
-  return [...august23BlogPosts.map((post) => ({ slug: post.slug })), ...blogPosts.map((post) => ({ slug: post.slug })), ...generatedBlogPosts.map((item) => ({ slug: item[0] })), ...batchBlogPosts.map((item) => ({ slug: item.slug })), ...august13BlogPosts.map((item) => ({ slug: item.slug })), ...august14BlogPosts.map((item) => ({ slug: item.slug })), ...august17BlogPosts.map((item) => ({ slug: item.slug })), ...october5BlogDrafts.map((item) => ({ slug: item.slug }))];
+  return [...august23BlogPosts.map((post) => ({ slug: post.slug })), ...blogPosts.map((post) => ({ slug: post.slug })), ...generatedBlogPosts.map((item) => ({ slug: item[0] })), ...batchBlogPosts.map((item) => ({ slug: item.slug })), ...august13BlogPosts.map((item) => ({ slug: item.slug })), ...august14BlogPosts.map((item) => ({ slug: item.slug })), ...august17BlogPosts.map((item) => ({ slug: item.slug })), ...october5BlogDrafts.map((item) => ({ slug: item.slug }))].filter(({slug}) => !isPrunedPath(`/blog/${slug}`));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
@@ -282,6 +283,7 @@ const oct22Slugs = new Set(["service-shared-inbox-sla-exception","service-templa
 
 export default async function Post({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  if (isPrunedPath(`/blog/${slug}`)) notFound();
   const august23 = august23BlogPosts.find((item) => item.slug === slug);
   if (august23) {
     const canonical = `https://outsourcedservice.com/blog/${august23.slug}`;

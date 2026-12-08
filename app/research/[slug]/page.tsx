@@ -1,4 +1,5 @@
 import {notFound} from 'next/navigation';
+import {isPrunedPath} from '../../pruned-paths';
 import { StickyArticleToc } from '../../sticky-article-toc';
 import {Header,Footer,JsonLd} from '../../components';
 import {researchPosts} from '../../fleet-content';
@@ -19,14 +20,14 @@ import {Nov08ResearchArticle} from '../../nov08-article';
 const publicationDateFormatter=new Intl.DateTimeFormat('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'});
 const formatPublicationDate=(value:string)=>publicationDateFormatter.format(new Date(`${value}T00:00:00Z`));
 
-export function generateStaticParams(){return researchPosts.map(p=>({slug:p.slug}))}
+export function generateStaticParams(){return researchPosts.filter(p=>!isPrunedPath(`/research/${p.slug}`)).map(p=>({slug:p.slug}))}
 export async function generateMetadata({params}:{params:Promise<{slug:string}>}){
   const {slug}=await params; const post=researchPosts.find(p=>p.slug===slug);
   const updated=post&&'updated' in post&&typeof post.updated==='string'?post.updated:undefined;
   return post?{title:post.title,description:post.excerpt,alternates:{canonical:`https://outsourcedservice.com/research/${post.slug}`},openGraph:{title:post.title,description:post.excerpt,type:'article',url:`https://outsourcedservice.com/research/${post.slug}`,images:[`https://outsourcedservice.com${post.thumbnail}`],...(updated?{modifiedTime:updated}:{})}}:{}
 }
 export default async function ResearchArticle({params}:{params:Promise<{slug:string}>}){
-  const {slug}=await params; const post=researchPosts.find(p=>p.slug===slug); if(!post)notFound(); const updated='updated' in post&&typeof post.updated==='string'?post.updated:post.published;
+  const {slug}=await params; if(isPrunedPath(`/research/${slug}`))notFound(); const post=researchPosts.find(p=>p.slug===slug); if(!post)notFound(); const updated='updated' in post&&typeof post.updated==='string'?post.updated:post.published;
   const url=`https://outsourcedservice.com/research/${post.slug}`;
   const nov08=november08ResearchBatch.find(p=>p.slug===slug);
   const nov09=november09ResearchBatch.find(p=>p.slug===slug);

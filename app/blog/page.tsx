@@ -1,1 +1,1 @@
-import {Header,Footer} from '../components';import {Library} from '../studio';export const metadata={title:'Blog',alternates:{canonical:'/blog'}};export default function Page(){return <><Header/><Library kind='blog'/><Footer/></>}
+import {FeaturedComparison} from './FeaturedComparison';import {Header,Footer} from '../components';import {Library} from '../studio';export const metadata={title:'Blog',alternates:{canonical:'/blog'}};export default function Page(){return <><Header/><Library kind='blog'/><FeaturedComparison/><Footer/></>}
