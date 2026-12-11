@@ -1,0 +1,232 @@
+[
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/24-7-customer-support-coverage",
+        "title": "24/7 Support Coverage Outsourcing",
+        "image": "/service-catalog/24-7-customer-support-coverage.jpg"
+      },
+      {
+        "path": "/services/ad-hoc-back-office-support",
+        "title": "Ad Hoc Back Office Support Services",
+        "image": "/service-catalog/ad-hoc-back-office-support.jpg"
+      },
+      {
+        "path": "/services/admin-support",
+        "title": "Admin Support",
+        "image": "/service-catalog/admin-support.jpg"
+      },
+      {
+        "path": "/services/crm-case-administration",
+        "title": "CRM Case Administration",
+        "image": "/service-catalog/crm-case-administration.jpg"
+      },
+      {
+        "path": "/services/escalation-coordination",
+        "title": "Escalation Coordination",
+        "image": "/service-catalog/escalation-coordination.jpg"
+      },
+      {
+        "path": "/services/knowledge-base-maintenance",
+        "title": "Knowledge Base Maintenance",
+        "image": "/studio-20261113/knowledge-base-maintenance.webp"
+      },
+      {
+        "path": "/services/live-chat-outsourcing",
+        "title": "Live Chat Outsourcing Services",
+        "image": "/service-catalog/live-chat-outsourcing.jpg"
+      },
+      {
+        "path": "/services/operations-support",
+        "title": "Operations Support",
+        "image": "/service-catalog/operations-support.jpg"
+      },
+      {
+        "path": "/services/order-status-support",
+        "title": "Order Status Support",
+        "image": "/service-catalog/order-status-support.jpg"
+      },
+      {
+        "path": "/services/outsourced-help-desk-services",
+        "title": "Outsourced Help Desk Services with 24/7 Coverage",
+        "image": "/service-catalog/outsourced-help-desk-services.jpg"
+      },
+      {
+        "path": "/services/return-and-exchange-coordination",
+        "title": "Return & Exchange Coordination Support",
+        "image": "/service-catalog/return-and-exchange-coordination.jpg"
+      },
+      {
+        "path": "/services/return-inspection",
+        "title": "Returned Item Condition Inspection Service",
+        "image": "/service-catalog/return-inspection.jpg"
+      },
+      {
+        "path": "/services/returns-administration",
+        "title": "Returns Administration",
+        "image": "/service-catalog/returns-administration.jpg"
+      },
+      {
+        "path": "/services/subscription-support",
+        "title": "Subscription Support",
+        "image": "/studio-20261113/subscription-support.webp"
+      },
+      {
+        "path": "/services/ticket-queue-management",
+        "title": "Ticket Queue Management",
+        "image": "/studio-20261113/ticket-queue-management.webp"
+      },
+      {
+        "path": "/services/zendesk-customer-support-outsourcing",
+        "title": "Ticket Queue Management in Your Zendesk or Freshdesk",
+        "image": "/service-catalog/zendesk-customer-support-outsourcing.jpg"
+      },
+      {
+        "path": "/services/reverse-logistics-services",
+        "title": "U.S. Reverse Logistics Services",
+        "image": "/service-catalog/reverse-logistics-services.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/abandoned-cart-follow-up-calls",
+        "title": "Abandoned-Cart Follow-Up Calling",
+        "image": "/service-catalog/abandoned-cart-follow-up-calls.jpg"
+      },
+      {
+        "path": "/services/appointment-coordination",
+        "title": "Appointment Coordination",
+        "image": "/studio-20261113/appointment-coordination.webp"
+      },
+      {
+        "path": "/services/appointment-reminders-and-confirmations",
+        "title": "Scheduling Lifecycle & Attendance Control",
+        "image": "/service-catalog/appointment-reminders-and-confirmations.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/billing-support-outsourcing",
+        "title": "Outsourced Billing Questions Support",
+        "image": "/service-catalog/billing-support-outsourcing.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/contact-reason-analysis",
+        "title": "Contact Reason Analysis and Root Cause Reporting",
+        "image": "/service-catalog/contact-reason-analysis.jpg"
+      },
+      {
+        "path": "/services/return-photo-documentation",
+        "title": "Photo Documentation & Inventory Condition Reporting",
+        "image": "/service-catalog/return-photo-documentation.jpg"
+      },
+      {
+        "path": "/services/reporting-and-qa",
+        "title": "Reporting and QA",
+        "image": "/studio-20261113/reporting-and-qa.webp"
+      },
+      {
+        "path": "/services/service-quality-audits",
+        "title": "Service Quality Audits",
+        "image": "/studio-20261113/service-quality-audits.webp"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/customer-onboarding-support",
+        "title": "Customer Onboarding Support",
+        "image": "/studio-20261113/customer-onboarding-support.webp"
+      },
+      {
+        "path": "/services/customer-service-data-analytics",
+        "title": "Customer Service Data Analytics and Monthly Reporting",
+        "image": "/service-catalog/customer-service-data-analytics.jpg"
+      },
+      {
+        "path": "/services/customer-support",
+        "title": "Customer Support",
+        "image": "/service-catalog/customer-support.jpg"
+      },
+      {
+        "path": "/services/customer-support-quality-assurance",
+        "title": "Email Support Quality Assurance and SLA Reporting",
+        "image": "/service-catalog/customer-support-quality-assurance.jpg"
+      },
+      {
+        "path": "/services/inbound-and-outbound-call-handling",
+        "title": "Inbound and Outbound Call Center Services in Detroit",
+        "image": "/service-catalog/inbound-and-outbound-call-handling.jpg"
+      },
+      {
+        "path": "/services/retail-customer-inquiry-answering",
+        "title": "Retail Customer Inquiry Answering Service",
+        "image": "/service-catalog/retail-customer-inquiry-answering.jpg"
+      },
+      {
+        "path": "/services/seasonal-customer-support-scaling",
+        "title": "Scalable Peak-Season Email Support Capacity",
+        "image": "/service-catalog/seasonal-customer-support-scaling.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/ecommerce-customer-support",
+        "title": "eCommerce Order, Return and Subscription Support",
+        "image": "/service-catalog/ecommerce-customer-support.jpg"
+      },
+      {
+        "path": "/services/tiered-technical-support-outsourcing",
+        "title": "Tiered Technical Support Services",
+        "image": "/service-catalog/tiered-technical-support-outsourcing.jpg"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/employee-management-support",
+        "title": "Employee Management and HR Support Services",
+        "image": "/service-catalog/employee-management-support.jpg"
+      },
+      {
+        "path": "/services/workforce-and-service-efficiency-analysis",
+        "title": "Service Efficiency and Workforce Management Analysis",
+        "image": "/service-catalog/workforce-and-service-efficiency-analysis.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sales & marketing",
+    "items": [
+      {
+        "path": "/services/multilingual-contact-centre-services",
+        "title": "Multilingual Contact Centre Services for Global Brands",
+        "image": "/service-catalog/multilingual-contact-centre-services.jpg"
+      },
+      {
+        "path": "/services/sales-support-outsourcing",
+        "title": "Outsourced Sales Support Services",
+        "image": "/service-catalog/sales-support-outsourcing.jpg"
+      }
+    ]
+  }
+]
