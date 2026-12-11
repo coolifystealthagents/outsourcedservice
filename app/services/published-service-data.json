@@ -1,0 +1,1149 @@
+{
+  "customer-support": {
+    "existing": true,
+    "title": "Customer Service Outsourcing for Phone, Chat, Email and SMS",
+    "group": "channels",
+    "deliverable": "A channel-specific support playbook, QA sample and queue of decisions beyond the approved policy.",
+    "example": "A customer begins in SMS and follows up by phone about the same request. Join the interaction history and confirm identity before applying the relevant response or escalation rule.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A channel-specific support playbook, QA sample and queue of decisions beyond the approved policy.",
+    "workflow": [
+      {
+        "title": "Core Support Contact Types",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Channel Coverage (Phone, Chat, Email, SMS)",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Escalation Rules and Decision Limits",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A channel-specific support playbook, QA sample and queue of decisions beyond the approved policy."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A channel-specific support playbook, QA sample and queue of decisions beyond the approved policy."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/customer-support.jpg",
+    "alt": "Preparing the next day’s materials during Ticket Queue Management"
+  },
+  "outsourced-help-desk-services": {
+    "existing": false,
+    "title": "Outsourced Help Desk Services with 24/7 Coverage",
+    "group": "channels",
+    "deliverable": "A helpdesk intake and escalation plan with priority levels, handoff owners and review expectations.",
+    "example": "A user reports the same outage twice through different channels. Link the duplicate request and keep one escalation history for the technician.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A helpdesk intake and escalation plan with priority levels, handoff owners and review expectations.",
+    "workflow": [
+      {
+        "title": "Tier 1 and Tier 2 Ticket Handling",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "After-Hours and Overnight Queue Coverage",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Escalation and Handoff Protocols",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A helpdesk intake and escalation plan with priority levels, handoff owners and review expectations."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A helpdesk intake and escalation plan with priority levels, handoff owners and review expectations."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-help-desk-services.jpg",
+    "alt": "Sorting completed and outstanding work during Research Assistance"
+  },
+  "ecommerce-customer-support": {
+    "existing": false,
+    "title": "eCommerce Order, Return and Subscription Support",
+    "group": "commerce",
+    "deliverable": "A retail support playbook covering order, return, subscription and marketplace cases with approval boundaries.",
+    "example": "A customer asks to exchange a subscription item already in fulfillment. Verify the order state and route policy exceptions to the merchant.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A retail support playbook covering order, return, subscription and marketplace cases with approval boundaries.",
+    "workflow": [
+      {
+        "title": "Order Status Support",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Returns and Refunds Administration",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Subscription and Marketplace Support",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A retail support playbook covering order, return, subscription and marketplace cases with approval boundaries."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A retail support playbook covering order, return, subscription and marketplace cases with approval boundaries."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/ecommerce-customer-support.jpg",
+    "alt": "A practical bottleneck being resolved during Customer Support Services"
+  },
+  "order-status-support": {
+    "existing": true,
+    "title": "Order Status Support for Retail",
+    "group": "commerce",
+    "deliverable": "An order lookup record, approved shipping response and carrier exception handoff.",
+    "example": "A customer asks for delivery confirmation on a two-carton order. Check each package reference and route the unmatched tracking number to the fulfillment owner.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An order lookup record, approved shipping response and carrier exception handoff.",
+    "workflow": [
+      {
+        "title": "Order status lookup handling",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Shipping inquiry responses",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Product-detail Q&A",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An order lookup record, approved shipping response and carrier exception handoff."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An order lookup record, approved shipping response and carrier exception handoff."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/order-status-support.jpg",
+    "alt": "An informal walk-through in the working space during Order Status Support"
+  },
+  "zendesk-customer-support-outsourcing": {
+    "existing": false,
+    "title": "Ticket Queue Management in Your Zendesk or Freshdesk",
+    "group": "channels",
+    "deliverable": "A Zendesk implementation and operating scope with queues, approved macros and reporting ownership.",
+    "example": "A new macro changes the escalation language for one product. Run it through the owner’s test queue and review the output before making it available.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A Zendesk implementation and operating scope with queues, approved macros and reporting ownership.",
+    "workflow": [
+      {
+        "title": "Supported ticketing platforms and access setup",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Ticket logging, categorisation and queue handling",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Reporting and measurability of every contact",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A Zendesk implementation and operating scope with queues, approved macros and reporting ownership."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A Zendesk implementation and operating scope with queues, approved macros and reporting ownership."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/zendesk-customer-support-outsourcing.jpg",
+    "alt": "A detail of the actual tools in use during Customer Onboarding Support"
+  },
+  "multilingual-contact-centre-services": {
+    "existing": false,
+    "title": "Multilingual Contact Centre Services for Global Brands",
+    "group": "channels",
+    "deliverable": "A multilingual service coverage plan with vetted scripts, staffing windows and escalation routes.",
+    "example": "A caller mixes two languages while discussing a refund. Use the agreed interpreter or language queue and retain the issue context during transfer.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A multilingual service coverage plan with vetted scripts, staffing windows and escalation routes.",
+    "workflow": [
+      {
+        "title": "Supported languages and coverage hours",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Channels offered (phone, chat, SMS, email)",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Agent recruitment, training and QA process",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A multilingual service coverage plan with vetted scripts, staffing windows and escalation routes."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A multilingual service coverage plan with vetted scripts, staffing windows and escalation routes."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/multilingual-contact-centre-services.jpg",
+    "alt": "One person reviewing a routine correction during Meeting Preparation"
+  },
+  "seasonal-customer-support-scaling": {
+    "existing": false,
+    "title": "Scalable Peak-Season Email Support Capacity",
+    "group": "channels",
+    "deliverable": "A seasonal coverage runbook with anticipated peaks, training and overflow activation thresholds.",
+    "example": "A promotion begins earlier than historical staffing models expect. Use the new launch date and tested escalation capacity to revise the plan.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A seasonal coverage runbook with anticipated peaks, training and overflow activation thresholds.",
+    "workflow": [
+      {
+        "title": "Peak capacity ramp-up process (2 to 4 weeks)",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Agent recruitment and onboarding for surges",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Forecasting and staffing planning",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A seasonal coverage runbook with anticipated peaks, training and overflow activation thresholds."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A seasonal coverage runbook with anticipated peaks, training and overflow activation thresholds."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/seasonal-customer-support-scaling.jpg",
+    "alt": "Someone retrieving an item from its normal storage during Inbound Customer Call Answering"
+  },
+  "24-7-customer-support-coverage": {
+    "existing": false,
+    "title": "24/7 Support Coverage Outsourcing",
+    "group": "channels",
+    "deliverable": "A 24-hour handoff roster with queue ownership, backup coverage and escalation expectations.",
+    "example": "A case is waiting on a vendor when the region changes shifts. Give the new owner the confirmed deadline and the vendor’s latest response in one record.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A 24-hour handoff roster with queue ownership, backup coverage and escalation expectations.",
+    "workflow": [
+      {
+        "title": "Follow-the-sun staffing model",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Workforce management and scheduling",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Escalation and SLA structure",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A 24-hour handoff roster with queue ownership, backup coverage and escalation expectations."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A 24-hour handoff roster with queue ownership, backup coverage and escalation expectations."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/24-7-customer-support-coverage.jpg",
+    "alt": "Preparing an item for handoff during Customer Support Services"
+  },
+  "live-chat-outsourcing": {
+    "existing": false,
+    "title": "Live Chat Outsourcing Services",
+    "group": "channels",
+    "deliverable": "A live chat playbook with response eligibility, verified identity flow and transfer notes.",
+    "example": "A visitor asks for account-specific data through anonymous chat. Invite them to the approved verification channel before discussing any account information.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A live chat playbook with response eligibility, verified identity flow and transfer notes.",
+    "workflow": [
+      {
+        "title": "Chat staffing and concurrency model",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Response time and resolution SLAs",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "AI-assisted knowledge retrieval and routing",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A live chat playbook with response eligibility, verified identity flow and transfer notes."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A live chat playbook with response eligibility, verified identity flow and transfer notes."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/live-chat-outsourcing.jpg",
+    "alt": "Looking up a reference before making a decision during Project Coordination"
+  },
+  "tiered-technical-support-outsourcing": {
+    "existing": false,
+    "title": "Tiered Technical Support Services",
+    "group": "tickets",
+    "deliverable": "A technical support coverage matrix by tier, with issue history and handoff ownership.",
+    "example": "A first-line agent sees a reproducible problem outside the approved playbook. Capture the permitted environment details and hand off to the designated technical queue.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with the original ticket, impact criteria and the assigned queue. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A technical support coverage matrix by tier, with issue history and handoff ownership.",
+    "workflow": [
+      {
+        "title": "Tier 1/Tier 2 troubleshooting scope",
+        "description": "Start with the original ticket, impact criteria and the assigned queue. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Playbook-based escalation procedures",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Knowledge base and resolution tracking",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A technical support coverage matrix by tier, with issue history and handoff ownership."
+      }
+    ],
+    "start": "Bring the original ticket, impact criteria and the assigned queue. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A technical support coverage matrix by tier, with issue history and handoff ownership."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the original ticket, impact criteria and the assigned queue. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/tiered-technical-support-outsourcing.jpg",
+    "alt": "A check before sending something out during Expense Administration"
+  },
+  "billing-support-outsourcing": {
+    "existing": false,
+    "title": "Outsourced Billing Questions Support",
+    "group": "operations",
+    "deliverable": "A billing inquiry worklist with invoice sources, open questions and credit or adjustment approval routes.",
+    "example": "A customer says a credit never appeared against an invoice. Compare the approved documents and route any adjustment to billing for sign-off.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A billing inquiry worklist with invoice sources, open questions and credit or adjustment approval routes.",
+    "workflow": [
+      {
+        "title": "Billing Question Types",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Agent Decision Limits",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Escalation to Your Team",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A billing inquiry worklist with invoice sources, open questions and credit or adjustment approval routes."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A billing inquiry worklist with invoice sources, open questions and credit or adjustment approval routes."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/billing-support-outsourcing.jpg",
+    "alt": "A brief question between two colleagues during Administrative Support Services"
+  },
+  "customer-support-quality-assurance": {
+    "existing": false,
+    "title": "Email Support Quality Assurance and SLA Reporting",
+    "group": "quality",
+    "deliverable": "An email QA scorecard, response-time report and a review list for sampling and coaching.",
+    "example": "A case looks slow because the customer replied in a new thread. Reconcile the conversation IDs before applying the service-time metric.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An email QA scorecard, response-time report and a review list for sampling and coaching.",
+    "workflow": [
+      {
+        "title": "SLA definitions (first reply within 2 hours)",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Continuous monitoring of first response time, CSAT and resolution rate",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Monthly reports and strategic reviews with optimisation actions",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An email QA scorecard, response-time report and a review list for sampling and coaching."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An email QA scorecard, response-time report and a review list for sampling and coaching."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/customer-support-quality-assurance.jpg",
+    "alt": "Receiving the first work item of a shift during Reporting and Quality Assurance"
+  },
+  "returns-administration": {
+    "existing": true,
+    "title": "U.S. Returns Management Services",
+    "group": "commerce",
+    "deliverable": "A return log with authorization status, carrier tracking and unresolved disposition or refund actions.",
+    "example": "A return arrives with the wrong accessory. Record the discrepancy against the authorization and send evidence to the merchant decision owner before changing the refund status.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A return log with authorization status, carrier tracking and unresolved disposition or refund actions.",
+    "workflow": [
+      {
+        "title": "End-to-end returns workflow",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Customization to your business model",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Onboarding for online and brick-and-mortar retailers",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A return log with authorization status, carrier tracking and unresolved disposition or refund actions."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A return log with authorization status, carrier tracking and unresolved disposition or refund actions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/returns-administration.jpg",
+    "alt": "Following up on one missing piece during Call Disposition Reporting"
+  },
+  "return-inspection": {
+    "existing": false,
+    "title": "Returned Item Condition Inspection Service",
+    "group": "commerce",
+    "deliverable": "A return inspection checklist with expected items, condition grades and an exception hold for review.",
+    "example": "A device arrives with accessories missing. Record the contents against the return authorization and route proposed grading to the merchant.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A return inspection checklist with expected items, condition grades and an exception hold for review.",
+    "workflow": [
+      {
+        "title": "Inspection Service Levels",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Damage and Missing Parts Checks",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Labeling and Packaging Defect Review",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A return inspection checklist with expected items, condition grades and an exception hold for review."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A return inspection checklist with expected items, condition grades and an exception hold for review."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/return-inspection.jpg",
+    "alt": "A check before sending something out during Returns Administration"
+  },
+  "return-photo-documentation": {
+    "existing": false,
+    "title": "Photo Documentation & Inventory Condition Reporting",
+    "group": "commerce",
+    "deliverable": "A condition-photo and item-location record with source references and a review-ready status update.",
+    "example": "A damaged package lacks a readable label in its first photograph. Capture the permitted identifier in a second shot and link both to the same return.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A condition-photo and item-location record with source references and a review-ready status update.",
+    "workflow": [
+      {
+        "title": "Photographs of Returned Products",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Condition and Storage Location Report",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Client Status Updates",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A condition-photo and item-location record with source references and a review-ready status update."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A condition-photo and item-location record with source references and a review-ready status update."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/return-photo-documentation.jpg",
+    "alt": "Checking a discrepancy against a second source during Call Disposition Reporting"
+  },
+  "reverse-logistics-services": {
+    "existing": false,
+    "title": "U.S. Reverse Logistics Services",
+    "group": "commerce",
+    "deliverable": "A reverse logistics handoff with carrier references, receipt status and approved location or disposition instructions.",
+    "example": "A return is routed to an old warehouse address. Verify the carrier scan and send the mismatch to the logistics owner before promising the customer an outcome.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A reverse logistics handoff with carrier references, receipt status and approved location or disposition instructions.",
+    "workflow": [
+      {
+        "title": "Reverse logistics scope",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Coordination with your team across the U.S. and Europe",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Customer-expectation service standards",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A reverse logistics handoff with carrier references, receipt status and approved location or disposition instructions."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A reverse logistics handoff with carrier references, receipt status and approved location or disposition instructions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/reverse-logistics-services.jpg",
+    "alt": "A quiet moment immediately after the task during Order Status Call Management"
+  },
+  "return-and-exchange-coordination": {
+    "existing": false,
+    "title": "Return & Exchange Coordination Support",
+    "group": "commerce",
+    "deliverable": "An exchange worklist with original order, approved replacement details and fulfillment handoff status.",
+    "example": "The requested replacement size is unavailable. Check approved alternatives and let the merchant decide which option to offer.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An exchange worklist with original order, approved replacement details and fulfillment handoff status.",
+    "workflow": [
+      {
+        "title": "Return request capture",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Routing details to fulfillment team",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Exchange coordination workflow",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An exchange worklist with original order, approved replacement details and fulfillment handoff status."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An exchange worklist with original order, approved replacement details and fulfillment handoff status."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/return-and-exchange-coordination.jpg",
+    "alt": "Finishing the last open item before leaving during Order Status Support"
+  },
+  "customer-service-data-analytics": {
+    "existing": false,
+    "title": "Customer Service Data Analytics and Monthly Reporting",
+    "group": "quality",
+    "deliverable": "A contact center analysis pack with dated source data, category definitions and review findings.",
+    "example": "A drop in ticket count comes from a channel that stopped exporting. Identify the missing feed before interpreting the trend.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A contact center analysis pack with dated source data, category definitions and review findings.",
+    "workflow": [
+      {
+        "title": "What Customer Service Data Analytics Covers",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Monthly Reporting Cadence and Format",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Scalable Reporting and Data Visualization",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A contact center analysis pack with dated source data, category definitions and review findings."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A contact center analysis pack with dated source data, category definitions and review findings."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/customer-service-data-analytics.jpg",
+    "alt": "Checking a discrepancy against a second source during Service Quality Audits"
+  },
+  "contact-reason-analysis": {
+    "existing": false,
+    "title": "Contact Reason Analysis and Root Cause Reporting",
+    "group": "quality",
+    "deliverable": "A contact-reason register with recurring drivers, sample cases and owners for proposed fixes.",
+    "example": "Order status contacts rise after a shipping email template changes. Tie the reason to redacted cases and hand the pattern to the email owner for investigation.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A contact-reason register with recurring drivers, sample cases and owners for proposed fixes.",
+    "workflow": [
+      {
+        "title": "How Contact Reasons Are Ranked",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Fixable Issues Outside the Contact Center",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Tracking Volume After a Fix",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A contact-reason register with recurring drivers, sample cases and owners for proposed fixes."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A contact-reason register with recurring drivers, sample cases and owners for proposed fixes."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/contact-reason-analysis.jpg",
+    "alt": "Sorting completed and outstanding work during Reporting and Quality Assurance"
+  },
+  "workforce-and-service-efficiency-analysis": {
+    "existing": false,
+    "title": "Service Efficiency and Workforce Management Analysis",
+    "group": "quality",
+    "deliverable": "A workforce analysis report with coverage, queue demand and clearly stated assumptions.",
+    "example": "The reporting period includes a holiday with reduced coverage. Label the schedule and compare like-for-like periods before making a staffing decision.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A workforce analysis report with coverage, queue demand and clearly stated assumptions.",
+    "workflow": [
+      {
+        "title": "Workforce Management Analysis",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Service Efficiency Improvements",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Process Optimization Reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A workforce analysis report with coverage, queue demand and clearly stated assumptions."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A workforce analysis report with coverage, queue demand and clearly stated assumptions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/workforce-and-service-efficiency-analysis.jpg",
+    "alt": "An anonymous workstation between appointments during Call Quality Assurance"
+  },
+  "admin-support": {
+    "existing": true,
+    "title": "Business Administrative Support Services",
+    "group": "operations",
+    "deliverable": "A task tracker, organized source records and a list of decisions for the accountable administrator.",
+    "example": "A request to edit standing vendor instructions arrives by email. Draft the proposed revision and preserve the current version until the process owner approves the change.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A task tracker, organized source records and a list of decisions for the accountable administrator.",
+    "workflow": [
+      {
+        "title": "Admin functions covered for small to large businesses",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Industry-experienced admin staffing model",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Scalable, flexible service tiers and pricing basis",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A task tracker, organized source records and a list of decisions for the accountable administrator."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A task tracker, organized source records and a list of decisions for the accountable administrator."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/admin-support.jpg",
+    "alt": "The person responsible taking a call during Operations Support Services"
+  },
+  "appointment-reminders-and-confirmations": {
+    "existing": false,
+    "title": "Scheduling Lifecycle & Attendance Control",
+    "group": "operations",
+    "deliverable": "An appointment confirmation calendar with approved message timing, response capture and rescheduling handoffs.",
+    "example": "A customer replies to confirm a different date than the reminder says. Record the requested date and get staff confirmation before sending a change notice.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An appointment confirmation calendar with approved message timing, response capture and rescheduling handoffs.",
+    "workflow": [
+      {
+        "title": "Confirmation and reminder cadence",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Rescheduling and recurring-meeting rules",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "CRM and messaging trigger setup",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An appointment confirmation calendar with approved message timing, response capture and rescheduling handoffs."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An appointment confirmation calendar with approved message timing, response capture and rescheduling handoffs."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/appointment-reminders-and-confirmations.jpg",
+    "alt": "An anonymous workstation between appointments during Operations Support Services"
+  },
+  "crm-case-administration": {
+    "existing": true,
+    "title": "CRM Data Entry and Record Maintenance Support",
+    "group": "operations",
+    "deliverable": "A clean CRM worklist with linked source records, ownership and a candidate duplicate queue.",
+    "example": "A billing case and a shipping case share an email address. Link the histories for review but keep both tickets until the case owner confirms they describe the same issue.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A clean CRM worklist with linked source records, ownership and a candidate duplicate queue.",
+    "workflow": [
+      {
+        "title": "Approved customer record updates and data matching",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Duplicate cleanup and field accuracy checks",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Ownership of follow-up actions and audit reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A clean CRM worklist with linked source records, ownership and a candidate duplicate queue."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A clean CRM worklist with linked source records, ownership and a candidate duplicate queue."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/crm-case-administration.jpg",
+    "alt": "A colleague explaining one small detail during Knowledge Base Maintenance"
+  },
+  "escalation-coordination": {
+    "existing": true,
+    "title": "Customer Support Escalation Handling",
+    "group": "quality",
+    "deliverable": "An escalation log with customer context, assigned decision owner and next follow-up time.",
+    "example": "An agent sees a repeated billing dispute after a weekend handoff. Gather the transaction reference, prior response and remaining dispute, then assign it to the authorized team with the next update time.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An escalation log with customer context, assigned decision owner and next follow-up time.",
+    "workflow": [
+      {
+        "title": "Escalation triage and routing rules",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Tiered handoff and resolution tracking",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Escalation reporting and quality review",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An escalation log with customer context, assigned decision owner and next follow-up time."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An escalation log with customer context, assigned decision owner and next follow-up time."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/escalation-coordination.jpg",
+    "alt": "Looking up a reference before making a decision during Knowledge Base Maintenance"
+  },
+  "operations-support": {
+    "existing": true,
+    "title": "Outsourced Operations Support Services for Back-Office Workflows",
+    "group": "operations",
+    "deliverable": "A back-office handoff register with work volume, open exceptions and a clear review cadence.",
+    "example": "A new team picks up a queue after the cutoff. Supply the last processed row, the next unassigned item and the outstanding approval so the owner can restart safely.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A back-office handoff register with work volume, open exceptions and a clear review cadence.",
+    "workflow": [
+      {
+        "title": "Scope of Operations Support Covered",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Workflow Handoffs, SLAs and Escalation Paths",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Reporting, Quality Checks and Process Documentation",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A back-office handoff register with work volume, open exceptions and a clear review cadence."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A back-office handoff register with work volume, open exceptions and a clear review cadence."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/operations-support.jpg",
+    "alt": "Finishing the last open item before leaving during Customer Win-Back Call Campaigns"
+  },
+  "inbound-and-outbound-call-handling": {
+    "existing": false,
+    "title": "Inbound and Outbound Call Center Services in Detroit",
+    "group": "channels",
+    "deliverable": "A call-handling guide with approved inbound and outbound purposes, callback ownership and review samples.",
+    "example": "A callback reaches someone other than the intended contact. Keep personal details out of the conversation and log a permitted next step.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A call-handling guide with approved inbound and outbound purposes, callback ownership and review samples.",
+    "workflow": [
+      {
+        "title": "Inbound Call Handling",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Outbound Calling Programs",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Response Time and Service Quality Standards",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A call-handling guide with approved inbound and outbound purposes, callback ownership and review samples."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A call-handling guide with approved inbound and outbound purposes, callback ownership and review samples."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/inbound-and-outbound-call-handling.jpg",
+    "alt": "Following up on one missing piece during Administrative Support Services"
+  },
+  "retail-customer-inquiry-answering": {
+    "existing": false,
+    "title": "Retail Customer Inquiry Answering Service",
+    "group": "commerce",
+    "deliverable": "A branded retail response guide with product and shipping references plus an exception route.",
+    "example": "A shopper asks about a product feature absent from the approved catalog. Flag it for the merchandise owner and avoid promising that the item supports it.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A branded retail response guide with product and shipping references plus an exception route.",
+    "workflow": [
+      {
+        "title": "Order status and shipping questions",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Product-detail inquiry handling",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Branded greeting script setup",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A branded retail response guide with product and shipping references plus an exception route."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A branded retail response guide with product and shipping references plus an exception route."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/retail-customer-inquiry-answering.jpg",
+    "alt": "One person reviewing a routine correction during Customer Onboarding Support"
+  },
+  "abandoned-cart-follow-up-calls": {
+    "existing": false,
+    "title": "Abandoned-Cart Follow-Up Calling",
+    "group": "channels",
+    "deliverable": "A cart follow-up worklist with approved outreach permission, script and outcome logging.",
+    "example": "A shopper opts out during a call. Close the active task and record the preference under the campaign’s suppression rules.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A cart follow-up worklist with approved outreach permission, script and outcome logging.",
+    "workflow": [
+      {
+        "title": "Outbound follow-up call process",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Shopper re-engagement scripts",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Revenue recovery estimates",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A cart follow-up worklist with approved outreach permission, script and outcome logging."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A cart follow-up worklist with approved outreach permission, script and outcome logging."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/abandoned-cart-follow-up-calls.jpg",
+    "alt": "A field note or paper worklist being updated during Returns Administration"
+  },
+  "sales-support-outsourcing": {
+    "existing": false,
+    "title": "Outsourced Sales Support Services",
+    "group": "operations",
+    "deliverable": "A sales operations worklist with approved lead stages, outreach handoffs and pipeline reports.",
+    "example": "Two reps claim the same active account. Gather the ownership history and ask the sales lead to confirm allocation before reassigning it.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A sales operations worklist with approved lead stages, outreach handoffs and pipeline reports.",
+    "workflow": [
+      {
+        "title": "Lead Generation",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Customer Relationship Nurturing",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Conversion Tracking",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A sales operations worklist with approved lead stages, outreach handoffs and pipeline reports."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A sales operations worklist with approved lead stages, outreach handoffs and pipeline reports."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/sales-support-outsourcing.jpg",
+    "alt": "A field note or paper worklist being updated during Inbox Triage"
+  },
+  "employee-management-support": {
+    "existing": false,
+    "title": "Employee Management and HR Support Services",
+    "group": "operations",
+    "deliverable": "An employee administration task map with HR ownership, access controls and status-reporting cadence.",
+    "example": "A manager forwards a restricted personnel record to a shared queue. Preserve access controls and ask HR to move the task through its approved channel.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An employee administration task map with HR ownership, access controls and status-reporting cadence.",
+    "workflow": [
+      {
+        "title": "HR administration scope",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Employee records and onboarding support",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Escalation and strategic HR consulting model",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An employee administration task map with HR ownership, access controls and status-reporting cadence."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An employee administration task map with HR ownership, access controls and status-reporting cadence."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/employee-management-support.jpg",
+    "alt": "A quiet moment immediately after the task during Service Quality Audits"
+  },
+  "ad-hoc-back-office-support": {
+    "existing": false,
+    "title": "Ad Hoc Back Office Support Services",
+    "group": "operations",
+    "deliverable": "A bounded task queue with accepted inputs, output criteria and an owner for exceptions.",
+    "example": "A flexible admin request grows into a recurring reconciliation process. Document the scope change and obtain owner approval before taking it into recurring work.",
+    "owner": "Your team sets reply policies, refund authority and communication rules. Specialists document exceptions and route commercial decisions to the authorized owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A bounded task queue with accepted inputs, output criteria and an owner for exceptions.",
+    "workflow": [
+      {
+        "title": "Types of ad hoc requests handled",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Request intake and turnaround process",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Pricing and engagement model",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A bounded task queue with accepted inputs, output criteria and an owner for exceptions."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A bounded task queue with accepted inputs, output criteria and an owner for exceptions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/ad-hoc-back-office-support.jpg",
+    "alt": "Someone retrieving an item from its normal storage during Ticket Queue Management"
+  }
+}
