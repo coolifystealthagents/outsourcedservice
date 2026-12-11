@@ -13,4 +13,5 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){con
   if (brief && !brief.existing) {
     return <><Header /><main id="main-content"><NewPublishedService service={brief} /></main><Footer /></>;
   }
-const s=d.services.find(s=>s.slug===slug);if(!s)notFound();return <><Header/><ServiceDetail s={s} heroPhoto={brief} editorial={<MappedServiceBrief slug={slug} />} /><Footer/></>}
+const s=d.services.find(s=>s.slug===slug);if(!s)notFound();return <><Header/><ServiceDetail s={s} heroPhoto={brief} editorial={<><MappedServiceBrief slug={slug} />{slug==="appointment-coordination"&&<ScopeExample id={slug}/>}</>} /><Footer/></>}
+import ScopeExample from "../ScopeExample";
