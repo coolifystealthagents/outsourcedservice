@@ -10,4 +10,6 @@ export default function RootLayout({children}:{children:React.ReactNode}){const 
           data-website-id="dc_xvjc5m1qikdh3m"
           data-domain="outsourcedservice.com"
           strategy="afterInteractive"
-        /></body></html>}
+        /><PostCoverAssets /></body></html>}
+
+import PostCoverAssets from "./PostCoverAssets";
