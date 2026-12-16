@@ -488,8 +488,8 @@ time{text-transform:none}
 .cso-faq-item{margin-bottom:.5em}
 .cso-references{font-size:14px;line-height:1.55;color:#40525e}
 .cso-references h2{font-size:1.25rem}
-.cso-rail-col{grid-area:rail;align-self:stretch;min-width:0}
-.cso-rail{position:sticky;top:88px;max-height:calc(100dvh - 104px);overflow-y:auto;display:flex;flex-direction:column;gap:14px;padding-right:2px}
+.cso-rail-col{grid-area:rail;position:sticky;top:88px;align-self:start;min-width:0;max-height:calc(100dvh - 104px);overflow-y:auto;display:flex;flex-direction:column}
+.cso-rail{display:flex;flex-direction:column;gap:14px;min-width:0;padding-right:2px}
 .cso-toc-desktop{background:#fff;border:1px solid #cbd7d5;border-radius:12px;padding:14px 16px}
 .cso-toc-desktop strong{display:block;margin:0 0 8px;color:#0f8f73;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
 .cso-rail ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr;gap:2px}
@@ -511,7 +511,7 @@ time{text-transform:none}
   .cso-hero{display:block;margin-bottom:18px}
   .cso-hero-img{margin-top:16px}
   .cso-grid{display:block}
-  .cso-rail-col{position:sticky;top:68px;z-index:45;margin:16px 0 20px}
+  .cso-rail-col{position:sticky;top:68px;z-index:45;display:block;max-height:none;overflow:visible;margin:16px 0 20px}
   .cso-rail{position:static;max-height:none;overflow:visible;padding-right:0}
   .cso-toc-desktop{display:none}
   .cso-rail-cta{display:none}

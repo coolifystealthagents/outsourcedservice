@@ -123,7 +123,7 @@ export function CustomerServiceOutsourcingArticle({ post }: { post: Post }) {
             ctaHref="/contact-us"
           />
         </aside>
-        <div className="cso-main" id="cso-body">
+        <div className="cso-main" id="cso-body" data-article-body>
           <CtaBanner eyebrow="Start here" heading={banner.heading} href={banner.href} label={banner.label} />
           {post.sections.map((section, sectionIndex) => (
             <div key={section.heading}>
