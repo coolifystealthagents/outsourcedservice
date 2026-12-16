@@ -468,3 +468,57 @@ time{text-transform:none}
   .home-guides{padding:70px 0}.home-guides .guide-grid h3{margin-top:22px}
   .home-final-panel{margin-bottom:66px;border-radius:14px}
 }
+
+/* 2026-12-15 customer service outsourcing article */
+.cso-page{width:min(1360px,calc(100% - 48px));margin:0 auto;padding:30px 0 64px}
+.cso-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,40%);gap:34px;align-items:center;margin:0 0 30px}
+.cso-hero-copy{min-width:0}
+.cso-hero-copy h1{margin:6px 0 12px;font-size:clamp(2rem,3.4vw,3rem);line-height:1.12}
+.cso-hero-copy .lead{margin:0 0 12px;max-width:720px}
+.cso-hero-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px}
+.cso-grid{display:grid;grid-template-columns:minmax(0,1fr) 280px;grid-template-areas:"main rail";gap:36px;align-items:start}
+.cso-main{grid-area:main;min-width:0;font-size:17px;line-height:1.72}
+.cso-main section{scroll-margin-top:104px}
+.cso-main h2{scroll-margin-top:104px;margin:1.9em 0 .6em;font-size:clamp(1.45rem,2.2vw,1.9rem);line-height:1.25}
+.cso-main h3{scroll-margin-top:104px;margin:1.4em 0 .45em;font-size:1.2rem;line-height:1.3}
+.cso-main p{margin:0 0 1.1em}
+.cso-main ol,.cso-main ul{margin:0 0 1.1em;padding-left:1.4em}
+.cso-main li{margin:0 0 .5em}
+.cso-main p a{color:#0b6e5b;text-decoration:underline}
+.cso-faq-item{margin-bottom:.5em}
+.cso-references{font-size:14px;line-height:1.55;color:#40525e}
+.cso-references h2{font-size:1.25rem}
+.cso-rail-col{grid-area:rail;align-self:stretch;min-width:0}
+.cso-rail{position:sticky;top:88px;max-height:calc(100dvh - 104px);overflow-y:auto;display:flex;flex-direction:column;gap:14px;padding-right:2px}
+.cso-toc-desktop{background:#fff;border:1px solid #cbd7d5;border-radius:12px;padding:14px 16px}
+.cso-toc-desktop strong{display:block;margin:0 0 8px;color:#0f8f73;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.cso-rail ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr;gap:2px}
+.cso-rail a{display:block;padding:5px 8px;border-left:2px solid transparent;color:#3c5360;font-size:14px;line-height:1.45;text-decoration:none}
+.cso-rail a:hover,.cso-rail .cso-toc-desktop a[aria-current=location]{border-left-color:#0f8f73;background:#e9f3f1;color:#075a49;font-weight:800}
+.cso-rail .toc-level-3 a{padding-left:20px;font-size:13px}
+.cso-rail-cta{background:#f4f8f9;border:1px solid #cbd7d5;border-radius:12px;padding:16px}
+.cso-rail-eyebrow{margin:0 0 6px;color:#0f8f73;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.cso-rail-heading{margin:0 0 12px;font-weight:800;line-height:1.35;color:#0b2738}
+.cso-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:10px;background:#0f8f73;color:#fff !important;font-weight:800;text-decoration:none;border-left:0 !important}
+.cso-rail .cso-btn{display:inline-flex;padding:10px 16px;background:#0f8f73;color:#fff;border-left:0}
+.cso-toc-mobile{display:none}
+.cso-banner{display:flex;justify-content:space-between;align-items:center;gap:24px;background:#0b2440;border-radius:16px;padding:22px 26px;margin:24px 0 28px}
+.cso-banner-eyebrow{margin:0 0 6px;color:#f4d35e;text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:800}
+.cso-banner-heading{margin:0;color:#fff;font-weight:800;font-size:1.25rem;line-height:1.3}
+.cso-banner-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 20px;border-radius:10px;background:#f4d35e;color:#0b2440 !important;font-weight:900;text-decoration:none;white-space:nowrap}
+@media(max-width:960px){
+  .cso-page{width:calc(100% - 32px);padding-top:20px}
+  .cso-hero{display:block;margin-bottom:18px}
+  .cso-hero-img{margin-top:16px}
+  .cso-grid{display:block}
+  .cso-rail-col{position:sticky;top:68px;z-index:45;margin:16px 0 20px}
+  .cso-rail{position:static;max-height:none;overflow:visible;padding-right:0}
+  .cso-toc-desktop{display:none}
+  .cso-rail-cta{display:none}
+  .cso-toc-mobile{display:block;padding:10px 12px;background:#fff;border:1px solid #cbd7d5;border-radius:10px}
+  .cso-toc-mobile[open]{max-height:min(56vh,380px);overflow:auto}
+  .cso-toc-mobile summary{cursor:pointer;font-weight:900;color:#0b2738;min-height:32px;display:flex;align-items:center}
+  .cso-toc-mobile ol{margin-top:8px}
+  .cso-banner{flex-direction:column;align-items:flex-start;gap:16px;padding:20px}
+  .cso-banner-btn{width:100%}
+}
