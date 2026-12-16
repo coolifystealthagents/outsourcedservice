@@ -1,0 +1,37 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "slug": "customer-service-outsourcing-company",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "/Users/teoadiputra/fleet/repos/outsourcedservice/publishing/humanizer/customer-service-outsourcing-company.before.md",
+  "before_sha256": "67ce2f8b7c9e1746d0432da83c6a4a764eb22623a1e63f80e51f666921171565",
+  "audit_path": "/Users/teoadiputra/fleet/repos/outsourcedservice/publishing/humanizer/customer-service-outsourcing-company.audit.md",
+  "final_path": "/Users/teoadiputra/fleet/repos/outsourcedservice/publishing/humanizer/customer-service-outsourcing-company.final.md",
+  "final_sha256": "616b60d6ad6c099c452119162ef68af7ed483dece71ff3ef585352dae73df5c8",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Customer Service Outsourcing Company",
+    "What defines a customer service outsourcing company",
+    "Key services offered by outsourcing companies",
+    "Common support services",
+    "How the service handoff works",
+    "What stays in house",
+    "Criteria for selecting the right outsourcing partner",
+    "Fit the skills",
+    "Check safety and rules",
+    "Agree on clear targets",
+    "Read the full price",
+    "Questions to ask before you sign",
+    "Overview of top outsourced customer support companies",
+    "Large global providers",
+    "Smaller and focused firms",
+    "Benefits of partnering with a specialized outsourcing firm",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
