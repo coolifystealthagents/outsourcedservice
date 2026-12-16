@@ -2,10 +2,10 @@
   "policy": "plain-language-humanizer-2026-12-08",
   "slug": "customer-service-outsourcing-company",
   "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
-  "before_path": "/Users/teoadiputra/fleet/repos/outsourcedservice/publishing/humanizer/customer-service-outsourcing-company.before.md",
+  "before_path": "publishing/humanizer/customer-service-outsourcing-company.before.md",
   "before_sha256": "67ce2f8b7c9e1746d0432da83c6a4a764eb22623a1e63f80e51f666921171565",
-  "audit_path": "/Users/teoadiputra/fleet/repos/outsourcedservice/publishing/humanizer/customer-service-outsourcing-company.audit.md",
-  "final_path": "/Users/teoadiputra/fleet/repos/outsourcedservice/publishing/humanizer/customer-service-outsourcing-company.final.md",
+  "audit_path": "publishing/humanizer/customer-service-outsourcing-company.audit.md",
+  "final_path": "publishing/humanizer/customer-service-outsourcing-company.final.md",
   "final_sha256": "616b60d6ad6c099c452119162ef68af7ed483dece71ff3ef585352dae73df5c8",
   "passes": [
     "humanize",
