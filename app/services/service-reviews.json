@@ -1,0 +1,230 @@
+{
+  "24-7-customer-support-coverage": {
+    "scenario": "A customer first contacts one shift and the case stays open into the next.",
+    "evidence": "Case handle, last response, and promised next update",
+    "check": "Confirm who takes over at the shift change",
+    "owner": "Support coverage lead"
+  },
+  "abandoned-cart-follow-up-calls": {
+    "scenario": "A customer buys the item through another channel before a planned call.",
+    "evidence": "Cart reference, purchase evidence, and current contact preference",
+    "check": "Remove the completed purchase from the approved follow-up queue",
+    "owner": "Campaign lead"
+  },
+  "ad-hoc-back-office-support": {
+    "scenario": "A one-off data cleanup request arrives with an unclear acceptance rule.",
+    "evidence": "Input set, sample output, and outstanding decision",
+    "check": "Agree the acceptance check before expanding to the full batch",
+    "owner": "Request owner"
+  },
+  "admin-support": {
+    "scenario": "A shared administrative request lacks the deadline one department is using.",
+    "evidence": "Source request, confirmed objective, and team calendar",
+    "check": "Record the due date and who accepts completion",
+    "owner": "Administration lead"
+  },
+  "appointment-coordination": {
+    "scenario": "A required attendee can only join after the scheduled start.",
+    "evidence": "Calendar availability, confirmed time zone, and required participants",
+    "check": "Approve the new time before issuing replacement invitations",
+    "owner": "Appointment owner"
+  },
+  "appointment-reminders-and-confirmations": {
+    "scenario": "A reminder response requests more time before confirming attendance.",
+    "evidence": "Appointment ID, requested change, and current confirmation state",
+    "check": "Track the response without marking the original slot confirmed",
+    "owner": "Scheduling owner"
+  },
+  "billing-support-outsourcing": {
+    "scenario": "A customer’s billing query references a credit still pending with finance.",
+    "evidence": "Invoice, credit request, and authorized response time",
+    "check": "Confirm what can be shared before updating the customer",
+    "owner": "Billing lead"
+  },
+  "contact-reason-analysis": {
+    "scenario": "One customer message raises an order question and a billing issue.",
+    "evidence": "Source contact, taxonomy, and primary reason rule",
+    "check": "Confirm how multiple reasons should count in the report",
+    "owner": "Contact analytics owner"
+  },
+  "crm-case-administration": {
+    "scenario": "Two case records refer to a single callback and contain different due times.",
+    "evidence": "Case IDs, customer agreement, and most recent timeline",
+    "check": "Identify the correct lead case before closing a duplicate",
+    "owner": "Case administration lead"
+  },
+  "customer-onboarding-support": {
+    "scenario": "A customer attends training but has not selected an administrator.",
+    "evidence": "Training completion, pending nomination, and next setup task",
+    "check": "Resolve ownership before calling setup ready",
+    "owner": "Onboarding owner"
+  },
+  "customer-service-data-analytics": {
+    "scenario": "A self-service change sharply reduces the volume reported for one contact category.",
+    "evidence": "Release time, channel totals, and classification rule",
+    "check": "Determine whether the change reflects demand or reporting",
+    "owner": "Service analytics owner"
+  },
+  "customer-support": {
+    "scenario": "A customer asks a routine question and requests a policy exception in one message.",
+    "evidence": "Request history, approved answer, and exception owner",
+    "check": "Answer within authority and route the unresolved request",
+    "owner": "Support lead"
+  },
+  "customer-support-quality-assurance": {
+    "scenario": "A reviewer credits an agent for a response that failed to set a next update time.",
+    "evidence": "Scorecard, support transcript, and disputed criterion",
+    "check": "Confirm how the standard applies to future reviews",
+    "owner": "QA lead"
+  },
+  "ecommerce-customer-support": {
+    "scenario": "A buyer reports damage while the order shows only partial delivery.",
+    "evidence": "Order lines, approved evidence channel, and delivery status",
+    "check": "Identify which line needs review and who approves a remedy",
+    "owner": "Ecommerce support owner"
+  },
+  "employee-management-support": {
+    "scenario": "An employee’s routine schedule request also includes a confidential question.",
+    "evidence": "General request ID, restricted correspondence, and authorized recipient",
+    "check": "Route private information separately under the approved process",
+    "owner": "People operations owner"
+  },
+  "escalation-coordination": {
+    "scenario": "An issue crosses multiple teams before a customer update is due.",
+    "evidence": "Current evidence, original escalation reason, and update deadline",
+    "check": "Confirm one accountable owner for communications",
+    "owner": "Escalation manager"
+  },
+  "inbound-and-outbound-call-handling": {
+    "scenario": "An inbound response arrives while a separate outbound attempt is scheduled.",
+    "evidence": "Contact history, approved disposition, and next-contact setting",
+    "check": "Reschedule or suppress the call according to contact rules",
+    "owner": "Call operations lead"
+  },
+  "knowledge-base-maintenance": {
+    "scenario": "A published article uses an obsolete screenshot after a workflow change.",
+    "evidence": "Article version, approved steps, and links to affected articles",
+    "check": "Verify images and related links against the current workflow",
+    "owner": "Knowledge base owner"
+  },
+  "live-chat-outsourcing": {
+    "scenario": "A conversation requires a specialist who is temporarily offline.",
+    "evidence": "Chat context, transfer rule, and next response window",
+    "check": "Confirm the handoff destination before promising a resolution",
+    "owner": "Chat supervisor"
+  },
+  "multilingual-contact-centre-services": {
+    "scenario": "A customer changes language mid-conversation and the current queue cannot support it.",
+    "evidence": "Language preference, case context, and approved receiving queue",
+    "check": "Verify the next owner can continue without re-collecting details",
+    "owner": "Language operations lead"
+  },
+  "operations-support": {
+    "scenario": "A checklist shows a task complete even though a dependency is still waiting.",
+    "evidence": "Task log, open dependency, and sign-off status",
+    "check": "Resolve the dependency and confirm the correct status",
+    "owner": "Operations owner"
+  },
+  "order-status-support": {
+    "scenario": "A carrier update conflicts with the store’s delivery status.",
+    "evidence": "Store order, most recent carrier event, and customer update time",
+    "check": "Verify the source to use before reporting delivery status",
+    "owner": "Order support lead"
+  },
+  "outsourced-help-desk-services": {
+    "scenario": "One ticket requires help desk guidance and a separate administrator action.",
+    "evidence": "Ticket reference, approved troubleshooting, and administrator request",
+    "check": "Keep the customer informed while the authorized action is pending",
+    "owner": "Help desk lead"
+  },
+  "reporting-and-qa": {
+    "scenario": "A change in sampling coincides with a rise in reported defects.",
+    "evidence": "Sample membership, rating criteria, and report cutoff",
+    "check": "Check whether the comparison uses equivalent sample rules",
+    "owner": "Reporting and quality owner"
+  },
+  "retail-customer-inquiry-answering": {
+    "scenario": "An item is displayed as available in one location but the store has not confirmed stock.",
+    "evidence": "Product ID, store indication, and promised follow-up",
+    "check": "Verify the allowed response before confirming availability",
+    "owner": "Retail support manager"
+  },
+  "return-and-exchange-coordination": {
+    "scenario": "A customer requests an exchange while the returned item is still in transit.",
+    "evidence": "Original order, return authorization, and replacement request",
+    "check": "Confirm the applicable trigger for the replacement",
+    "owner": "Returns manager"
+  },
+  "return-inspection": {
+    "scenario": "Two received parcels share a return reference but have different contents.",
+    "evidence": "Parcel identifiers, inspection checklist, and item count",
+    "check": "Match each inspection to the correct return record",
+    "owner": "Warehouse returns reviewer"
+  },
+  "return-photo-documentation": {
+    "scenario": "Received photos omit the view required by the approved inspection checklist.",
+    "evidence": "Case ID, current photos, and missing view",
+    "check": "Confirm acceptable evidence before deciding the case is ready",
+    "owner": "Returns evidence lead"
+  },
+  "returns-administration": {
+    "scenario": "A return is marked received while the original authorization remains pending.",
+    "evidence": "Return reference, receipt event, and authorization state",
+    "check": "Check what is still required before sending it for a refund decision",
+    "owner": "Returns owner"
+  },
+  "reverse-logistics-services": {
+    "scenario": "A carrier reports a failed return pickup without a confirmed reschedule.",
+    "evidence": "Shipment reference, attempt time, and approved next step",
+    "check": "Determine which owner should request or approve another pickup",
+    "owner": "Reverse logistics lead"
+  },
+  "sales-support-outsourcing": {
+    "scenario": "A buyer asks for a different agreement after receiving an approved quote.",
+    "evidence": "Quote version, requested change, and named approver",
+    "check": "Review commercial terms before sending an updated quote",
+    "owner": "Sales owner"
+  },
+  "seasonal-customer-support-scaling": {
+    "scenario": "Forecasted peak volume overlaps with a temporary training backlog.",
+    "evidence": "Historical queue mix, forecast window, and staff availability",
+    "check": "Confirm training and staffing priorities before the peak",
+    "owner": "Seasonal operations lead"
+  },
+  "service-quality-audits": {
+    "scenario": "A procedure was changed during the period included in an audit sample.",
+    "evidence": "Sample dates, versions of the procedure, and affected cases",
+    "check": "Apply the appropriate version to each review result",
+    "owner": "Audit owner"
+  },
+  "subscription-support": {
+    "scenario": "A subscriber requests a plan change near the renewal cutoff.",
+    "evidence": "Request time, active plan, and effective-date rule",
+    "check": "Confirm authorized timing before communicating any price or credit",
+    "owner": "Subscription owner"
+  },
+  "ticket-queue-management": {
+    "scenario": "Several cases switch categories when a new triage rule is applied.",
+    "evidence": "Original queue, new routing rule, and open due dates",
+    "check": "Confirm priority and deadlines were preserved during the move",
+    "owner": "Queue manager"
+  },
+  "tiered-technical-support-outsourcing": {
+    "scenario": "A first-line agent hands off a case without noting the last approved test.",
+    "evidence": "Troubleshooting history, affected version, and named escalation owner",
+    "check": "Confirm that the receiving tier has enough evidence to continue",
+    "owner": "Technical support manager"
+  },
+  "workforce-and-service-efficiency-analysis": {
+    "scenario": "Average response time improves after the site excludes a slow queue from its report.",
+    "evidence": "Metric definition, eligible queues, and comparative cutoff",
+    "check": "Confirm the same scope before interpreting the performance change",
+    "owner": "Workforce analyst"
+  },
+  "zendesk-customer-support-outsourcing": {
+    "scenario": "A newly configured macro resolves a reply without preserving a needed follow-up status.",
+    "evidence": "Macro version, sample ticket, and intended state transition",
+    "check": "Verify case and customer outcomes before enabling the macro",
+    "owner": "Zendesk owner"
+  }
+}
