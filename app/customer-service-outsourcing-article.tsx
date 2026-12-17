@@ -13,6 +13,7 @@ type Post = {
   minutes?: number;
   published: string;
   image: string;
+  intro?: readonly string[];
   sections: readonly Section[];
   sources: readonly Source[];
   faq?: readonly FaqItem[];
@@ -125,6 +126,9 @@ export function CustomerServiceOutsourcingArticle({ post }: { post: Post }) {
         </aside>
         <div className="cso-main" id="cso-body" data-article-body>
           <CtaBanner eyebrow="Start here" heading={banner.heading} href={banner.href} label={banner.label} />
+          {post.intro?.map((paragraph) => (
+            <p key={paragraph.slice(0, 60)}>{renderInline(paragraph, 'intro')}</p>
+          ))}
           {post.sections.map((section, sectionIndex) => (
             <div key={section.heading}>
               {sectionIndex === 3 ? (
