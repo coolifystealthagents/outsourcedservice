@@ -1,0 +1,43 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "slug": "customer-support-outsourcing-service",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/customer-support-outsourcing-service.before.md",
+  "before_sha256": "65bf9341f2a1c5299753a793df99ca0e51d20c24fada8fdee8e4752f947f541b",
+  "audit_path": "publishing/humanizer/customer-support-outsourcing-service.audit.md",
+  "final_path": "publishing/humanizer/customer-support-outsourcing-service.final.md",
+  "final_sha256": "5c85f6de99dd04439ebb9c4560f9bad28089a5bbe559db41adc69c64eb02df56",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Customer Support Outsourcing Service",
+    "Introduction to customer service outsourcing",
+    "Benefits of outsourcing customer support",
+    "Common types of outsourcing services",
+    "Shared support desk",
+    "Dedicated support team",
+    "Channel-based support",
+    "Managed support and self-service",
+    "Top customer service outsourcing companies",
+    "Concentrix",
+    "Teleperformance",
+    "TaskUs",
+    "IBEX",
+    "SupportNinja",
+    "How to get started with outsourcing",
+    "FAQ: What is Customer Service Outsourcing? Beginner's Guide",
+    "What is customer service outsourcing?",
+    "Is outsourcing customer support only for large firms?",
+    "Which support channels can be outsourced?",
+    "What should stay in house?",
+    "How do I measure an outsourcing partner?",
+    "How much does a customer support outsourcing service cost?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
