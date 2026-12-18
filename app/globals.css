@@ -485,6 +485,9 @@ time{text-transform:none}
 .cso-main ol,.cso-main ul{margin:0 0 1.1em;padding-left:1.4em}
 .cso-main li{margin:0 0 .5em}
 .cso-main p a{color:#0b6e5b;text-decoration:underline}
+.cso-main .table-wrap{overflow-x:visible}
+.cso-main .article-table{min-width:0;width:100%;font-size:15px}
+.cso-main .article-table th,.cso-main .article-table td{overflow-wrap:anywhere}
 .cso-faq-item{margin-bottom:.5em}
 .cso-references{font-size:14px;line-height:1.55;color:#40525e}
 .cso-references h2{font-size:1.25rem}

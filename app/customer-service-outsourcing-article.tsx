@@ -2,7 +2,8 @@ import type { ReactNode } from 'react';
 import { ArticleTocRail } from './article-toc-rail';
 
 type Block = { heading: string; paragraphs: readonly string[]; list?: readonly string[] };
-type Section = Block & { subsections?: readonly Block[] };
+type Table = { headers: readonly string[]; rows: readonly (readonly string[])[] };
+type Section = Block & { subsections?: readonly Block[]; table?: Table };
 type FaqItem = { q: string; a: string };
 type Source = { label: string; url: string };
 type Post = {
@@ -139,6 +140,28 @@ export function CustomerServiceOutsourcingArticle({ post }: { post: Post }) {
                 {section.paragraphs.map((paragraph) => (
                   <p key={paragraph.slice(0, 60)}>{renderInline(paragraph, section.heading)}</p>
                 ))}
+                {section.table ? (
+                  <div className="table-wrap">
+                    <table className="article-table">
+                      <thead>
+                        <tr>
+                          {section.table.headers.map((header) => (
+                            <th key={header}>{header}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row, rowIndex) => (
+                          <tr key={rowIndex}>
+                            {row.map((cell) => (
+                              <td key={cell}>{renderInline(cell, `${section.heading}-cell`)}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                ) : null}
                 {section.list?.length ? (
                   <ol>
                     {section.list.map((item) => (
