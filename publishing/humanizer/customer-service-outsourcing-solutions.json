@@ -1,0 +1,37 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "slug": "customer-service-outsourcing-solutions",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/customer-service-outsourcing-solutions.before.md",
+  "before_sha256": "5f282bf91320079044ae4e4bd1bfdaf0620c3351e10dc0e55de9a3f86dae5659",
+  "audit_path": "publishing/humanizer/customer-service-outsourcing-solutions.audit.md",
+  "final_path": "publishing/humanizer/customer-service-outsourcing-solutions.final.md",
+  "final_sha256": "2fca7564d8240028375c42ff6704e0166dec7296951fd2bf3fc94a2d7063ec15",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Customer Service Outsourcing Solutions",
+    "Overview of Customer Service Outsourcing Solutions",
+    "Staff augmentation",
+    "Managed support",
+    "Project or seasonal support",
+    "Top Customer Support Outsourcing Companies in 2026",
+    "Concentrix",
+    "Teleperformance",
+    "TaskUs",
+    "SupportNinja",
+    "Startek",
+    "Questions to ask each firm",
+    "Ecommerce Customer Service Outsourcing: Key Considerations",
+    "How to Select the Best Outsourcing Solution for Your Business",
+    "Future Trends in Customer Service Outsourcing",
+    "Summary and Actionable Insights",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
