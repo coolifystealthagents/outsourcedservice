@@ -1,0 +1,39 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "slug": "outsourcing-ecommerce-customer-service",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/outsourcing-ecommerce-customer-service.before.md",
+  "before_sha256": "72760f088459cc7dd2fe3d808f0349f2203a3d3940619218918809781a86486a",
+  "audit_path": "publishing/humanizer/outsourcing-ecommerce-customer-service.audit.md",
+  "final_path": "publishing/humanizer/outsourcing-ecommerce-customer-service.final.md",
+  "final_sha256": "68bde26c14a92ae13804fad6386b57219996c9666c98885a4c48910262535dcb",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Outsourcing Ecommerce Customer Service",
+    "Overview of Ecommerce Customer Service Outsourcing",
+    "Unique Challenges in Ecommerce Support",
+    "Top Ecommerce Outsourcing Companies in 2026",
+    "Concentrix",
+    "Teleperformance",
+    "TaskUs",
+    "SupportNinja",
+    "Startek",
+    "Influx",
+    "Benefits of Outsourcing Ecommerce Customer Service",
+    "Tips for Selecting the Right Ecommerce Support Provider",
+    "Write a one-page scope first",
+    "Ask each firm the same questions",
+    "Check data care and access",
+    "Run a small four-week pilot",
+    "Agree on the exit before the start",
+    "Spot the red flags",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
