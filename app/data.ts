@@ -45,6 +45,7 @@ import { december15BlogPosts } from './dec15-content';
 import { december16BlogPosts } from './dec16-content';
 import { december18BlogPosts } from './dec18-content';
 import { december19BlogPosts } from './dec19-content';
+import { december30BlogPosts } from './dec30-content';
 import { december17BlogPosts } from './dec17-content';
 import { november19BlogPosts } from './nov19-content';
 import { november17BlogPosts } from './nov17-content';
@@ -106,6 +107,7 @@ export const services = [
 ] as const;
 
 export const blogPosts = [
+  ...december30BlogPosts,
   ...december19BlogPosts,
   ...december18BlogPosts,
   ...december17BlogPosts,

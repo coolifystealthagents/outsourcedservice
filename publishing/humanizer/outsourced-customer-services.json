@@ -1,0 +1,40 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "slug": "outsourced-customer-services",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/outsourced-customer-services.before.md",
+  "before_sha256": "7e62c4d29df2c5ddf2e7b98a55c780bf7e7f3397260d8b81a40983a2646e2d4a",
+  "audit_path": "publishing/humanizer/outsourced-customer-services.audit.md",
+  "final_path": "publishing/humanizer/outsourced-customer-services.final.md",
+  "final_sha256": "6965a90445236f2dc3b8c239e81e7e3e733842b3c42201881f21aed8080e62d8",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Outsourced Customer Services",
+    "Definition and scope of outsourced customer services",
+    "Advantages and disadvantages of outsourcing",
+    "Best practices for managing outsourced services",
+    "Write a one-page scope",
+    "Start with a small pilot",
+    "Set a simple scorecard",
+    "Name the handoff path",
+    "Guard data and tools",
+    "Agree on the exit first",
+    "Common pitfalls and how to avoid them",
+    "Examples of successful outsourced customer service models",
+    "Full-channel support for online stores",
+    "Returns and refunds at scale",
+    "Always-on coverage",
+    "Small team plus software",
+    "A made-up plan check",
+    "Frequently Asked Questions",
+    "What are the pros and cons of customer service outsourcing?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
