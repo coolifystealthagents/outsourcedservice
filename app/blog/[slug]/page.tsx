@@ -35,6 +35,7 @@ import { december15BlogBatch } from '../../dec15-batch';
 import { december18BlogBatch } from '../../dec18-batch';
 import { december19BlogBatch } from '../../dec19-batch';
 import { december30BlogBatch } from '../../dec30-batch';
+import { december31BlogBatch } from '../../dec31-batch';
 import { december17BlogBatch } from '../../dec17-batch';
 import { december16BlogBatch } from '../../dec16-batch';
 import { CustomerServiceOutsourcingArticle } from '../../customer-service-outsourcing-article';
@@ -306,6 +307,8 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
   const nov20 = november20BlogBatch.find((item) => item.slug === slug);
   const nov21 = november21BlogBatch.find((item) => item.slug === slug);
   const nov22 = november22BlogBatch.find((item) => item.slug === slug);
+  const dec31 = december31BlogBatch.find((item) => item.slug === slug);
+  if (dec31) return <><Header/><main className="section content-page"><CustomerServiceOutsourcingArticle post={dec31}/></main><Footer/></>;
   const dec30 = december30BlogBatch.find((item) => item.slug === slug);
   if (dec30) return <><Header/><main className="section content-page"><CustomerServiceOutsourcingArticle post={dec30}/></main><Footer/></>;
   const dec19 = december19BlogBatch.find((item) => item.slug === slug);
